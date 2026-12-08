@@ -1,0 +1,10 @@
+{
+  "name": "نور القرآن",
+  "short_name": "نور القرآن",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#142438",
+  "theme_color": "#142438",
+  "lang": "ar",
+  "dir": "rtl"
+}
